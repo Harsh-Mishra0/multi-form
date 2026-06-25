@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_steps_summaries",
+  "info": {
+    "displayName": "summary"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "discription": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

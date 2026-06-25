@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_shared_form_fields",
+  "info": {
+    "displayName": "form-field"
+  },
+  "options": {},
+  "attributes": {
+    "lable": {
+      "type": "string"
+    },
+    "placeholder": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "text",
+        "email",
+        "tel"
+      ]
+    },
+    "required": {
+      "type": "boolean"
+    }
+  },
+  "config": {}
+}

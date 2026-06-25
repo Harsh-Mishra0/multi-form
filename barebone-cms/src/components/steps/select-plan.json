@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_steps_select_plans",
+  "info": {
+    "displayName": "select-plan"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "monthlyLable": {
+      "type": "string"
+    },
+    "yearlyLable": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

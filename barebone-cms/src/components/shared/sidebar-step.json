@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_sidebar_steps",
+  "info": {
+    "displayName": "sidebar-step"
+  },
+  "options": {},
+  "attributes": {
+    "stepNumber": {
+      "type": "integer"
+    },
+    "title": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

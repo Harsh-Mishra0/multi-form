@@ -1,0 +1,42 @@
+# Dependencies
+**/node_modules/
+**/.pnp
+**/.pnp.*
+**/.yarn/*
+!**/.yarn/patches
+!**/.yarn/plugins
+!**/.yarn/releases
+!**/.yarn/versions
+
+# Next.js build and outputs
+barebone-next/.next/
+barebone-next/out/
+barebone-next/next-env.d.ts
+
+# Production and local builds
+**/build/
+**/dist/
+
+# Strapi folders and db files
+barebone-cms/.tmp/
+barebone-cms/.strapi/
+barebone-cms/public/uploads/*
+!barebone-cms/public/uploads/.gitkeep
+barebone-cms/.strapi-updater.json
+barebone-cms/.strapi-cloud.json
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and system files
+*.log
+*.log*
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Environments
+**/.env
+**/.env.local
+**/.env.*
